@@ -91,4 +91,4 @@ err = resources.UseFunc(conn, err, func (c *Connection) error {
 
 ## License
 
-MIT
+[MIT](./LICENSE)
